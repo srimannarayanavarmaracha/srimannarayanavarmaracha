@@ -1,16 +1,19 @@
-## Hi there 👋
+# Srimannarayana Varma Racha
+**Java Full-Stack Developer** | Hyderabad, Telangana, India  
+**Email:** srimannarayanavarmaracha@gmail.com | **LinkedIn:** [Srimannarayana Varma Racha](https://www.linkedin.com/in/srimannarayana-varma-racha-baa013442/)
 
-<!--
-**srimannarayanavarmaracha/srimannarayanavarmaracha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### About Me
+I'm a Java Full-Stack Developer focused on building web applications using Spring Boot and React. My main areas of focus include microservices architecture, RESTful API design, and clean database schemas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently sharpening my backend architecture skills and building microservices.
+- Interested in enterprise application development and database optimization.
+
+---
+
+### Tech Stack
+
+- **Backend:** Java (Core & 8+), Spring Boot, Spring Data JPA, Hibernate, RESTful APIs, Microservices
+- **Frontend:** React.js, JavaScript (ES6+), HTML5, CSS3
+- **Databases & Tools:** MySQL, PostgreSQL, Maven, Git, GitHub, Postman
