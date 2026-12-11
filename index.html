@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Portfolio of Srimannarayana Varma Racha — Java full-stack development, backend engineering, distributed systems and AI applications.">
+  <title>Srimannarayana Varma Racha | Software Engineer</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1020;--panel:#111a2e;--panel2:#151f36;--text:#eef3ff;--muted:#aab6ce;--line:rgba(177,195,230,.16);--accent:#8bb7ff;--accent2:#a78bfa;--green:#76e0bd;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 12% 0%,rgba(69,105,190,.18),transparent 36%),radial-gradient(ellipse at 88% 15%,rgba(122,87,190,.15),transparent 30%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.topbar{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.82);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:750;letter-spacing:-.04em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:26px;align-items:center;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--text)}.nav-toggle{display:none;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:10px;padding:8px 12px}
+    .hero{padding:112px 0 92px;display:grid;grid-template-columns:1.35fr .65fr;gap:54px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green);font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 16px var(--green)}h1{font-size:clamp(42px,6vw,70px);line-height:1.05;letter-spacing:-.065em;margin:20px 0 22px}.gradient{background:linear-gradient(100deg,#fff 10%,#9fc4ff 55%,#c3a8ff);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:680px;color:var(--muted);font-size:18px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:12px;border:1px solid var(--line);font-weight:650;font-size:14px;transition:transform .2s,border-color .2s}.btn:hover{transform:translateY(-2px);border-color:rgba(139,183,255,.65)}.btn.primary{background:linear-gradient(110deg,#8bb7ff,#a78bfa);color:#0b1020;border:0}.hero-card{background:linear-gradient(145deg,rgba(25,38,66,.92),rgba(15,23,41,.88));border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 28px 90px rgba(0,0,0,.22)}.hero-card .mini-label{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.13em}.hero-card h2{font-size:23px;letter-spacing:-.04em;margin:8px 0 18px}.stack{display:flex;flex-wrap:wrap;gap:8px}.chip{font-size:12px;color:#d9e5ff;border:1px solid rgba(139,183,255,.2);background:rgba(139,183,255,.08);padding:6px 10px;border-radius:999px}.statline{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding-top:16px;margin-top:22px;color:var(--muted);font-size:13px}.statline strong{color:var(--text);font-size:14px}
+    section{padding:76px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:30px}.kicker{color:var(--accent);font-size:12px;font-weight:750;letter-spacing:.15em;text-transform:uppercase}.section-head h2{font-size:clamp(29px,4vw,42px);letter-spacing:-.05em;line-height:1.15;margin:8px 0 0}.section-head p{color:var(--muted);max-width:480px;margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(160deg,rgba(21,31,54,.92),rgba(15,23,41,.9));border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;min-height:290px;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-4px);border-color:rgba(139,183,255,.45)}.card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.number{color:var(--accent);font-size:12px;font-weight:750;letter-spacing:.1em}.tag{font-size:11px;color:var(--green);border:1px solid rgba(118,224,189,.22);border-radius:999px;padding:4px 8px}.card h3{font-size:20px;line-height:1.3;letter-spacing:-.035em;margin:20px 0 10px}.card p{color:var(--muted);font-size:14px;margin:0 0 18px}.card .stack{margin-top:auto}.card-link{margin-top:20px;color:var(--accent);font-weight:700;font-size:13px}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}.panel h3{margin:0 0 16px;font-size:19px;letter-spacing:-.03em}.skill-list{display:flex;flex-wrap:wrap;gap:9px}.skill{background:var(--panel2);border:1px solid var(--line);padding:8px 11px;border-radius:10px;color:#dce6fb;font-size:13px}.principles{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.principle{padding:18px;border:1px solid var(--line);border-radius:14px;background:rgba(17,26,46,.65)}.principle strong{display:block;margin-bottom:5px}.principle span{color:var(--muted);font-size:13px}.contact{display:flex;justify-content:space-between;align-items:center;gap:24px;background:linear-gradient(115deg,rgba(43,65,110,.55),rgba(66,48,104,.45));border:1px solid var(--line);border-radius:22px;padding:34px}.contact h2{font-size:30px;letter-spacing:-.045em;margin:0 0 8px}.contact p{color:var(--muted);margin:0}.footer{padding:28px 0;color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:18px}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;padding:82px 0 70px;gap:32px}.hero-card{max-width:560px}.grid{grid-template-columns:1fr 1fr}.section-head{display:block}.section-head p{margin-top:12px}.navlinks{gap:16px}}
+    @media(max-width:600px){.wrap{width:min(var(--max),calc(100% - 28px))}.nav{height:64px}.nav-toggle{display:block}.navlinks{display:none;position:absolute;top:64px;left:0;right:0;padding:18px 22px 22px;background:#0e1628;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.hero{padding:66px 0 58px}h1{font-size:44px}.lead{font-size:16px}section{padding:58px 0}.grid,.two-col,.principles{grid-template-columns:1fr}.card{min-height:0}.contact{display:block;padding:26px}.contact .btn{margin-top:20px}.footer{display:block}.footer span{display:block;margin-top:6px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home">SVR<span>.</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <nav class="navlinks" id="navLinks" aria-label="Main navigation">
+        <a href="#work">Projects</a><a href="#skills">Skills</a><a href="#approach">Approach</a><a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow"><span class="dot"></span> Software engineer · Hyderabad, India</div>
+        <h1>Building reliable software with <span class="gradient">thoughtful engineering.</span></h1>
+        <p class="lead">I'm Srimannarayana Varma Racha. I build full-stack applications, backend services and AI-enabled systems, with Java as my primary language and Python as my secondary language.</p>
+        <div class="actions">
+          <a class="btn primary" href="#work">Explore projects <span aria-hidden="true">&nbsp;↗</span></a>
+          <a class="btn" href="https://github.com/srimannarayanavarmaracha" target="_blank" rel="noreferrer">GitHub profile</a>
+          <a class="btn" href="mailto:srimannarayanavarmaracha@gmail.com">Get in touch</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Engineering focus">
+        <div class="mini-label">Current engineering focus</div>
+        <h2>Backend-first. Full-stack capable.</h2>
+        <div class="stack">
+          <span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Python</span><span class="chip">React</span><span class="chip">PostgreSQL</span><span class="chip">Kafka</span><span class="chip">Redis</span><span class="chip">Docker</span>
+        </div>
+        <div class="statline"><span>Primary language<br><strong>Java</strong></span><span>Secondary language<br><strong>Python</strong></span><span>Career focus<br><strong>SDE</strong></span></div>
+      </aside>
+    </div>
+
+    <section id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">Selected work</div><h2>Engineering projects</h2></div>
+          <p>Practical systems exploring reliability, distributed workflows, AI retrieval and full-stack application development.</p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div class="card-top"><span class="number">01 / AI SYSTEMS</span><span class="tag">RAG</span></div>
+            <h3>Enterprise RAG & Citation AI Copilot</h3>
+            <p>Document-grounded question answering with hybrid retrieval, citations, JWT security, document ingestion and streaming responses.</p>
+            <div class="stack"><span class="chip">Java 21</span><span class="chip">Spring AI</span><span class="chip">React</span><span class="chip">PostgreSQL</span><span class="chip">Redis</span></div>
+            <a class="card-link" href="https://github.com/srimannarayanavarmaracha/enterprise-rag-ai-copilot" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+          <article class="card">
+            <div class="card-top"><span class="number">02 / DISTRIBUTED SYSTEMS</span><span class="tag">API GATEWAY</span></div>
+            <h3>Distributed Rate Limiter & API Gateway</h3>
+            <p>Rate-limiting gateway using atomic Redis Lua operations, multiple algorithms, fallback behavior and load testing.</p>
+            <div class="stack"><span class="chip">Java 21</span><span class="chip">Spring Boot</span><span class="chip">Redis</span><span class="chip">k6</span><span class="chip">Docker</span></div>
+            <a class="card-link" href="https://github.com/srimannarayanavarmaracha/distributed-rate-limiter-gateway" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+          <article class="card">
+            <div class="card-top"><span class="number">03 / MICROSERVICES</span><span class="tag">EVENT-DRIVEN</span></div>
+            <h3>Event-Driven Order & Inventory Platform</h3>
+            <p>Microservices platform focused on idempotency, transactional outbox, optimistic locking and resilient Kafka processing.</p>
+            <div class="stack"><span class="chip">Java 21</span><span class="chip">Spring Boot</span><span class="chip">Kafka</span><span class="chip">PostgreSQL</span><span class="chip">React</span></div>
+            <a class="card-link" href="https://github.com/srimannarayanavarmaracha/event-driven-order-platform" target="_blank" rel="noreferrer">View repository ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">Technical toolkit</div><h2>Skills & technologies</h2></div>
+          <p>A growing toolkit across backend engineering, frontend development, data, infrastructure and AI application development.</p>
+        </div>
+        <div class="two-col">
+          <div class="panel"><h3>Languages & application development</h3><div class="skill-list"><span class="skill">Java — Primary</span><span class="skill">Python — Secondary</span><span class="skill">Spring Boot</span><span class="skill">Spring Security</span><span class="skill">Hibernate / JPA</span><span class="skill">REST APIs</span><span class="skill">React</span><span class="skill">TypeScript</span><span class="skill">JavaScript</span><span class="skill">HTML & CSS</span></div></div>
+          <div class="panel"><h3>Data, systems & delivery</h3><div class="skill-list"><span class="skill">PostgreSQL</span><span class="skill">MySQL</span><span class="skill">Redis</span><span class="skill">Apache Kafka</span><span class="skill">Microservices</span><span class="skill">Spring AI / RAG</span><span class="skill">Docker</span><span class="skill">JUnit 5</span><span class="skill">Maven</span><span class="skill">GitHub Actions</span><span class="skill">Postman</span><span class="skill">k6</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="approach">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="kicker">Engineering mindset</div><h2>How I approach software</h2></div>
+          <p>I value maintainable solutions that are understandable, testable and dependable—not just code that works once.</p>
+        </div>
+        <div class="principles">
+          <div class="principle"><strong>Understand the problem</strong><span>Clarify requirements, constraints, data flow and failure cases before implementation.</span></div>
+          <div class="principle"><strong>Design for correctness</strong><span>Use clear boundaries, validation, safe state changes and deliberate transaction handling.</span></div>
+          <div class="principle"><strong>Test meaningful behavior</strong><span>Cover core logic and important integration paths with repeatable automated checks.</span></div>
+          <div class="principle"><strong>Make work reproducible</strong><span>Document architecture and setup, and use containers and automation where appropriate.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="contact">
+          <div><div class="kicker">Let's connect</div><h2>Have a project or opportunity?</h2><p>I'm interested in software engineering, backend and Java full-stack opportunities.</p></div>
+          <a class="btn primary" href="mailto:srimannarayanavarmaracha@gmail.com">Email me ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year"></span> Srimannarayana Varma Racha</span><span>Designed and built with HTML, CSS & JavaScript · <a href="https://github.com/srimannarayanavarmaracha">GitHub</a></span></footer>
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const links = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    links.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
