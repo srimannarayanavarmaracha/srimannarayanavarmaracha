@@ -1,7 +1,7 @@
 <h1 align="center">Srimannarayana Varma Racha</h1>
 
 <p align="center">
-  <strong>Software Engineer | Java Full Stack | Backend Engineering | AI Systems</strong><br/>
+  <strong>Software Development Engineer | Backend Engineering | Distributed Systems | Java & Python</strong><br/>
   Hyderabad, Telangana, India
 </p>
 
@@ -21,11 +21,11 @@
 
 ## About
 
-I build full-stack applications and backend systems with a focus on **clean architecture, reliable APIs, data consistency, and practical problem-solving**.
+I build software with a backend-first approach, focusing on **clean architecture, reliable APIs, data consistency, and practical problem-solving**.
 
-My primary development language is **Java**, with **Python** as my secondary language. I work across backend services, web application development, databases, distributed systems, and AI-enabled applications. I enjoy taking a project from its architecture and implementation through testing, containerization, and clear documentation.
+**Java is my primary development language, and Python is my secondary language.** My project work spans backend services, full-stack applications, databases, distributed systems, and AI-enabled software. I take projects from architecture and implementation through testing, containerization, and technical documentation.
 
-I'm focused on growing as a **Software Development Engineer (SDE)** by building production-minded projects and strengthening my foundations in data structures, algorithms, object-oriented design, and system design.
+I'm developing as a **Software Development Engineer (SDE)** by building practical engineering projects and strengthening my foundations in data structures, algorithms, object-oriented design, and system design.
 
 ## Featured Engineering Projects
 
